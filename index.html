@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{margin:0}main{box-sizing:border-box}[hidden]{display:none!important}</style>
+<title>Mis camisas</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap">
+<style>
+/* Web personal de columna angosta: cabecera, menú lateral y cajitas. Solo tema claro */
+:root{color-scheme:light;--fondo:#fde8f0;--caja:#fffafc;--linea:#eaa0bb;--rosa:#c2386d;--tinta:#6b4252;--suave:#fbdbe7}
+html{scrollbar-color:#eaa0bb #fde8f0;scroll-behavior:smooth}
+body{background:var(--fondo) url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%208%208%22%20shape-rendering%3D%22crispEdges%22%3E%3Crect%20x%3D%222%22%20y%3D%221%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23f7bfd3%22/%3E%3Crect%20x%3D%224%22%20y%3D%221%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23f7bfd3%22/%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23f7bfd3%22/%3E%3Crect%20x%3D%223%22%20y%3D%222%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23f7bfd3%22/%3E%3Crect%20x%3D%224%22%20y%3D%222%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23f7bfd3%22/%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23f7bfd3%22/%3E%3Crect%20x%3D%226%22%20y%3D%225%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23f7bfd3%22/%3E%3C/svg%3E") 0 0/32px;color:var(--tinta);font:13px/1.6 DotGothic16,'MS PGothic',monospace}
+main{max-width:620px;margin:auto;padding-block:18px;padding-inline:16px;display:grid;grid-template-columns:140px minmax(0,1fr);gap:8px;align-items:start}
+header,footer{grid-column:1/-1;text-align:center}
+h1{font:400 28px/1.2 DotGothic16,monospace;color:var(--rosa);margin:0;text-shadow:2px 2px 0 #fff}
+h1::before,h1::after{content:"";display:inline-block;width:27px;height:21px;margin:0 8px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%209%207%22%20shape-rendering%3D%22crispEdges%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%221%22%20y%3D%220%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%227%22%20y%3D%220%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%228%22%20y%3D%220%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%220%22%20y%3D%221%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%222%22%20y%3D%221%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%223%22%20y%3D%221%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%225%22%20y%3D%221%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%226%22%20y%3D%221%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%227%22%20y%3D%221%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%228%22%20y%3D%221%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%220%22%20y%3D%222%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%221%22%20y%3D%222%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%223%22%20y%3D%222%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%224%22%20y%3D%222%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%225%22%20y%3D%222%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%227%22%20y%3D%222%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%228%22%20y%3D%222%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%220%22%20y%3D%223%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%221%22%20y%3D%223%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%222%22%20y%3D%223%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%224%22%20y%3D%223%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%225%22%20y%3D%223%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%226%22%20y%3D%223%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%227%22%20y%3D%223%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%228%22%20y%3D%223%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%220%22%20y%3D%224%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%221%22%20y%3D%224%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%223%22%20y%3D%224%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%225%22%20y%3D%224%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%227%22%20y%3D%224%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%228%22%20y%3D%224%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%223%22%20y%3D%225%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%225%22%20y%3D%225%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%222%22%20y%3D%226%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%223%22%20y%3D%226%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%225%22%20y%3D%226%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3C/svg%3E") center/contain no-repeat}
+section,nav,aside{background:var(--caja);border:1px solid var(--linea);padding:0 8px 10px;min-width:0}
+h2{font:400 13px/1.6 DotGothic16,monospace;margin:0 -8px 8px;padding:2px 8px;background:var(--suave);border-bottom:1px dotted var(--rosa);color:var(--rosa)}
+.lado,.centro{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+nav a{display:block;color:var(--tinta);text-decoration:none;border-bottom:1px dotted var(--linea);padding:2px 0}
+nav a::before{content:"";display:inline-block;width:9px;height:8px;margin-right:6px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%207%206%22%20shape-rendering%3D%22crispEdges%22%3E%3Crect%20x%3D%221%22%20y%3D%220%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%222%22%20y%3D%220%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%224%22%20y%3D%220%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%225%22%20y%3D%220%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%220%22%20y%3D%221%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%222%22%20y%3D%221%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%223%22%20y%3D%221%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%224%22%20y%3D%221%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%225%22%20y%3D%221%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%226%22%20y%3D%221%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%220%22%20y%3D%222%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%221%22%20y%3D%222%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%223%22%20y%3D%222%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%224%22%20y%3D%222%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%225%22%20y%3D%222%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%226%22%20y%3D%222%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%221%22%20y%3D%223%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%222%22%20y%3D%223%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%224%22%20y%3D%223%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%225%22%20y%3D%223%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%222%22%20y%3D%224%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%223%22%20y%3D%224%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3Crect%20x%3D%223%22%20y%3D%225%22%20width%3D%221%22%20height%3D%221%22%20fill%3D%22%23e0608f%22/%3E%3C/svg%3E") center/contain no-repeat}
+nav a:hover{background:var(--suave);color:var(--rosa)}
+#hoy{text-align:center}#hoy figure{max-width:96px;margin:auto}
+p{margin:0 0 8px}#msg{color:var(--rosa);margin:6px 0}
+input,button,.btn{font:inherit;color:var(--tinta);background:#fff;border:1px solid var(--linea);padding:3px 8px;max-width:100%;cursor:pointer}
+button:hover,.btn:hover{background:var(--suave)}
+:focus-visible,.btn:focus-within{outline:2px solid var(--rosa)}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:end}
+label{display:grid}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(62px,1fr));gap:6px}
+#cal h2{background:none;margin:10px 0 4px;padding:0}
+.week{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+figure{margin:0;position:relative;font-size:11px;line-height:1.3;text-align:center;min-width:0}
+figure img,.free{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;border:1px solid var(--linea);box-sizing:border-box}
+.free{display:grid;place-items:center;background:var(--suave)}
+figure button{position:absolute;top:0;right:0;padding:0 4px;line-height:1.2}
+.hoy img{border:2px solid var(--rosa)}
+.blinkies{display:flex;flex-wrap:wrap;gap:3px;justify-content:center;margin-bottom:6px}
+.blinkies b{font:400 10px/18px DotGothic16,monospace;width:100px;border:1px solid var(--rosa);background:#fff;color:var(--rosa);animation:b 1s steps(1) infinite}
+.blinkies b:nth-child(even){animation-delay:.5s}
+@keyframes b{50%{background:var(--suave);border-style:dotted}}
+@media(max-width:520px){main{grid-template-columns:minmax(0,1fr)}.week{gap:3px}}
+@media(prefers-reduced-motion:reduce){.blinkies b{animation:none}html{scroll-behavior:auto}}
+dialog{background:var(--caja);color:var(--tinta);border:1px solid var(--rosa);padding:10px;width:min(300px,86vw);text-align:center}
+dialog::backdrop{background:#6b425299}
+#cur{max-width:130px;margin:0 auto 8px}
+#otras{display:grid;grid-template-columns:repeat(auto-fill,minmax(56px,1fr));gap:5px;max-height:30vh;overflow:auto;margin:6px 0 10px}
+#otras button{padding:0;line-height:0}#otras button.sel{outline:2px solid var(--rosa)}
+#otras img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.week figure[role]{cursor:pointer}
+</style>
+<main>
+<header><h1>mis camisas</h1>bienvenida a mi closet ♡</header>
+<div class="lado">
+<nav><h2>navegación</h2><a href="#ropa">mi ropa</a><a href="#semestre">calendario</a></nav>
+<aside><h2>próxima pinta</h2><div id="hoy">arma tu calendario</div></aside>
+</div>
+<div class="centro">
+<section id="ropa"><h2>mi ropa <span id="n"></span></h2>
+<label class="btn" style="display:inline-block">+ subir fotos<input id="files" type="file" accept="image/*" multiple hidden></label>
+<p id="msg" role="status"></p>
+<div class="grid" id="closet"></div>
+<p style="margin:8px 0 0">las fotos se guardan solo en este navegador.</p>
+</section>
+<section id="semestre"><h2>calendario</h2>
+<p>fechas de ejemplo para 2027-1, cámbialas por las de tu universidad.</p>
+<div class="row">
+<label>primer día<input type="date" id="ini" value="2027-02-01"></label>
+<label>último día<input type="date" id="fin" value="2027-05-28"></label>
+<button id="go">armar</button>
+</div>
+<div id="cal"></div>
+</section>
+</div>
+<footer><div class="blinkies" aria-hidden="true"><b>♡ amo el rosa</b><b>☆ closet lleno</b><b>✿ santa marta</b></div>mis camisas · hecho por milena · 2026</footer>
+</main>
+<dialog id="look">
+<p id="dia"></p>
+<div id="cur"></div>
+<p>cambiar por otra (queda fija ese día):</p>
+<div id="otras"></div>
+<button id="skip"></button> <button id="x">cerrar</button>
+</dialog>
+<script>
+// Festivos de Colombia 2027 (solo los que caen de lunes a viernes)
+const FESTIVOS = ['01-01','01-11','03-22','03-25','03-26','05-10','05-31','06-07','07-05','07-12','07-20','08-16','10-18','11-01','11-15','12-08'].map(d => '2027-' + d);
+const $ = id => document.getElementById(id);
+const iso = d => d.toLocaleDateString('en-CA');
+const fecha = s => new Date(s + 'T12:00');
+let data = { shirts: [], plan: [], ini: '', fin: '' }, db;
+
+const req = indexedDB.open('camisas');
+req.onupgradeneeded = () => req.result.createObjectStore('s');
+req.onsuccess = () => {
+  db = req.result;
+  const r = db.transaction('s').objectStore('s').get('data');
+  r.onsuccess = () => { if (r.result) { data = r.result; if (data.ini) { $('ini').value = data.ini; $('fin').value = data.fin; } } draw(); };
+};
+req.onerror = () => $('msg').textContent = 'Este navegador no deja guardar las fotos. Prueba fuera del modo incógnito.';
+
+function save() {
+  if (db) db.transaction('s', 'readwrite').objectStore('s').put(data, 'data');
+  draw();
+}
+
+async function shrink(file) {
+  const img = await createImageBitmap(file);
+  const k = Math.min(1, 500 / Math.max(img.width, img.height));
+  const c = document.createElement('canvas');
+  c.width = img.width * k; c.height = img.height * k;
+  c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+  return c.toDataURL('image/jpeg', .8);
+}
+
+$('files').onchange = async e => {
+  let fail = 0;
+  for (const f of e.target.files) {
+    try { data.shirts.push({ id: Date.now() + Math.random(), src: await shrink(f) }); }
+    catch { fail++; }
+  }
+  e.target.value = '';
+  $('msg').textContent = fail ? `${fail} foto(s) no se pudieron leer. Usa JPG o PNG.` : (data.plan.length ? 'Toca "Armar calendario" para incluir las nuevas.' : '');
+  save();
+};
+
+// Regla: nunca la misma del mismo día la semana anterior; luego la menos usada y la que hace más tiempo no usas
+function build() {
+  const ini = $('ini').value, fin = $('fin').value, hoy = iso(new Date());
+  if (!data.shirts.length) return $('msg').textContent = 'Primero sube al menos una foto.';
+  if (!ini || !fin || ini > fin) return $('msg').textContent = 'Revisa las fechas del semestre.';
+  // Lo ya usado (antes de hoy) se conserva
+  const old = data.plan.filter(p => p.date < hoy && p.date >= ini && p.date <= fin);
+  const uses = {}, last = {}, byDay = {};
+  const note = (p, i) => { if (p.saltado) return; uses[p.id] = (uses[p.id] || 0) + 1; last[p.id] = i; byDay[fecha(p.date).getDay()] = p.id; };
+  old.forEach(note);
+  const keep = {};
+  data.plan.filter(p => p.date >= hoy && p.date >= ini && p.date <= fin && (p.saltado || (p.fijo && data.shirts.some(s => s.id === p.id)))).forEach(p => keep[p.date] = p);
+  const plan = [...old];
+  for (let d = fecha(ini); iso(d) <= fin; d.setDate(d.getDate() + 1)) {
+    const date = iso(d), day = d.getDay();
+    if (day === 0 || day === 6 || FESTIVOS.includes(date) || old.some(p => p.date === date) || (old.length && date < hoy)) continue;
+    if (keep[date]) { note(keep[date], plan.length); plan.push(keep[date]); continue; }
+    const options = data.shirts.filter(s => s.id !== byDay[day]);
+    const best = (options.length ? options : data.shirts).slice().sort((a, b) =>
+      (uses[a.id] || 0) - (uses[b.id] || 0) || (last[a.id] ?? -1) - (last[b.id] ?? -1))[0];
+    const p = { date, id: best.id };
+    note(p, plan.length);
+    plan.push(p);
+  }
+  Object.assign(data, { plan, ini, fin });
+  $('msg').textContent = '';
+  save();
+}
+$('go').onclick = build;
+
+function figure(src, text) {
+  const f = document.createElement('figure');
+  f.innerHTML = src ? `<img src="${src}" alt="Camisa">` : '<div class="free">Libre</div>';
+  f.append(text);
+  return f;
+}
+
+let cur;
+function openDay(p, text) {
+  cur = p;
+  $('dia').textContent = text;
+  paintDay();
+  $('look').showModal();
+}
+function paintDay() {
+  const s = data.shirts.find(o => o.id === cur.id);
+  const c = figure(cur.saltado ? null : s?.src, '');
+  if (cur.saltado) c.firstChild.textContent = 'no voy';
+  $('cur').replaceChildren(c);
+  $('skip').textContent = cur.saltado ? 'sí voy este día' : 'no voy este día';
+  $('otras').replaceChildren(...data.shirts.map(sh => {
+    const b = document.createElement('button'), i = new Image();
+    i.src = sh.src; i.alt = 'Camisa'; b.append(i);
+    if (sh.id === cur.id && !cur.saltado) b.className = 'sel';
+    b.onclick = () => { cur.id = sh.id; cur.fijo = true; cur.saltado = false; save(); paintDay(); };
+    return b;
+  }));
+}
+$('skip').onclick = () => { cur.saltado = !cur.saltado; save(); paintDay(); };
+$('x').onclick = () => $('look').close();
+
+function draw() {
+  $('n').textContent = data.shirts.length ? `(${data.shirts.length})` : '';
+  $('closet').replaceChildren(...data.shirts.map(s => {
+    const usos = data.plan.filter(p => p.id === s.id && !p.saltado && p.date <= iso(new Date())).length;
+    const f = figure(s.src, usos ? `usada ${usos}×` : 'sin usar'), x = document.createElement('button');
+    x.textContent = '×'; x.title = 'Quitar';
+    x.onclick = () => {
+      data.shirts = data.shirts.filter(o => o !== s);
+      if (data.plan.some(p => p.id === s.id && p.date >= iso(new Date()))) $('msg').textContent = 'Vuelve a armar el calendario.';
+      save();
+    };
+    f.append(x);
+    return f;
+  }));
+  const cal = $('cal'), weeks = {};
+  cal.replaceChildren();
+  for (const p of data.plan) {
+    const d = fecha(p.date);
+    d.setDate(d.getDate() - d.getDay() + 1);
+    (weeks[iso(d)] ||= {})[p.date] = p;
+  }
+  const fmt = (d, o) => d.toLocaleDateString('es-CO', o);
+  Object.entries(weeks).forEach(([monday, days], i) => {
+    const h = document.createElement('h2'), w = document.createElement('div');
+    h.textContent = `Semana ${i + 1}`; w.className = 'week';
+    for (let k = 0; k < 5; k++) {
+      const d = fecha(monday); d.setDate(d.getDate() + k);
+      const date = iso(d), p = days[date], shirt = p && !p.saltado && data.shirts.find(s => s.id === p.id);
+      const etiqueta = fmt(d, { weekday: 'short', day: 'numeric', month: 'short' });
+      const f = figure(shirt?.src, p?.fijo && shirt ? etiqueta + ' ♡' : etiqueta);
+      if (!shirt) f.firstChild.textContent = p?.saltado ? 'no voy' : FESTIVOS.includes(date) ? 'Festivo' : '—';
+      if (p && (shirt || p.saltado)) {
+        const abrir = () => openDay(p, fmt(d, { weekday: 'long', day: 'numeric', month: 'long' }));
+        f.tabIndex = 0; f.setAttribute('role', 'button'); f.onclick = abrir;
+        f.onkeydown = e => { if (e.key === 'Enter') abrir(); };
+      }
+      if (date === iso(new Date())) f.className = 'hoy';
+      w.append(f);
+    }
+    cal.append(h, w);
+  });
+  const next = data.plan.find(p => !p.saltado && p.date >= iso(new Date()) && data.shirts.some(s => s.id === p.id));
+  $('hoy').replaceChildren(next ? figure(data.shirts.find(s => s.id === next.id).src, fmt(fecha(next.date), { weekday: 'long', day: 'numeric', month: 'short' })) : 'arma tu calendario');
+}
+draw();
+</script>
